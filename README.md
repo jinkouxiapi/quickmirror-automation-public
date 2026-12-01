@@ -17,10 +17,10 @@
 
 | 分支 | 介绍 |
 |---|---|
-| `main` | 项目总览与功能分支索引 |
-| `feature/hongguo-watch` | 红果收藏自动观看功能 |
-| `feature/process-cleanup` | 手机后台进程清理功能 |
-| `feature/hongguo-shuaju-skill` | 红果刷剧 Skill 功能 |
+| main | 项目总览与功能分支索引 |
+| feature/hongguo-watch | 红果收藏自动观看功能 |
+| feature/process-cleanup | 手机后台进程清理功能 |
+| feature/hongguo-shuaju-skill | 红果刷剧 Skill 功能 |
 
 各功能分支使用独立 README 说明目标、适用范围和注意事项。
 
